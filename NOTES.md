@@ -1,5 +1,6 @@
-DHT Crawler 1.0.5.
+DHT Crawler 1.0.6.
 
-- Choose how far it searches. Settings › Background crawler has a DHT nodes to search slider, from 1,000 to 50,000 (default 10,000, up from a fixed 4,000).
+- <b>A real update check.</b> Settings › About › Check for updates now reads the signed app list on torusapps.com and tells you when a newer version is out, with a button to open its page. It runs only when you tap it and sends nothing about you or your catalogue.
+- About shows the version you have installed, and has Website, More apps, Privacy policy and Email links.
 
 Installs over the earlier version and keeps everything.
