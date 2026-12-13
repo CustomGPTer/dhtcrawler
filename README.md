@@ -12,10 +12,26 @@
 
 DHT Crawler keeps a searchable catalogue of torrent names, sizes and file lists on your phone. Add your own, or switch on the background crawler and it fills itself from the public DHT.
 
-- No account, no adverts, no tracking. Nothing is uploaded.
-- Background crawler (off until you switch it on): Wi-Fi only by default, pauses for Battery Saver, a mobile-data limit, and an optional VPN-only mode. It fetches torrent details only, never the files.
-- Search, favourites, keyword filters, encrypted backups and an optional app PIN.
-- Android 10 or later.
+### Finding
+
+- **Background crawler:** Off until you switch it on. Runs with a notification you can stop from at any time, and picks up again after a restart if you left it on.
+- **Your own imports:** Add .torrent files and magnet links. Every file is checked before it is saved.
+- **Availability checks:** Ask the DHT how many people are sharing one entry, only when you tap Check.
+
+### Your rules
+
+- **When it runs:** Wi-Fi only, any allowed connection, or Wi-Fi and charging. Optional VPN-only mode.
+- **Gentle on the phone:** Gentle, Normal, Fast or Extra fast speed. Pauses for Battery Saver and low battery, with a daily mobile-data limit.
+- **What it keeps:** Adult content and your blocked keywords skipped by default. A storage limit that never removes favourites or your own imports.
+- **How far it searches:** Choose how many DHT nodes the crawler keeps in touch with, from 1,000 to 50,000 (10,000 to start).
+
+### Keeping it
+
+- **Search that works:** Whole words, word starts, phrases and words to leave out. Filter by type, size, seeds, how new and quality (4K, HDR, x265 and more), sort by seeds or size, and save searches that tell you about new finds.
+- **Tidy results:** Site adverts trimmed from names, the 4K and 1080p copies of one episode grouped together, and junk hidden. The original name is always kept.
+- **English titles:** Russian, Chinese and Japanese names shown in English, translated on your phone, and found with English words in Search.
+- **Export and back up:** Export a search, your favourites or everything as a web page you can search offline, a spreadsheet, a magnet list or a database backup that opens on a computer and moves to another phone. Passphrase-encrypted backups too.
+- **App lock:** An optional PIN with fingerprint or face unlock, and screens hidden from screenshots while it is on.
 
 > **Please read before you download:** Some uses of DHT Crawler can break the law. [What the law says](https://torusapps.com/law/#dhtcrawler).
 
