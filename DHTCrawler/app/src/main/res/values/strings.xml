@@ -1,0 +1,32 @@
+<resources>
+    <color name="launcher_background">#08111E</color>
+    <string name="vpn_reminder">VPN reminder</string>
+    <string name="allow_metered">Allow metered connections</string>
+    <string name="compact_search">Compact search results</string>
+    <string name="record_history">Record search history</string>
+    <string name="allow_biometrics">Allow device biometrics</string>
+    <string name="crawl_background">Crawl in the background</string>
+    <string name="crawl_vpn_only">Only crawl while a VPN is active</string>
+    <string name="crawl_pause_saver">Pause while Battery Saver is on</string>
+    <string name="crawl_skip_adult">Skip adult content</string>
+    <string name="translate_titles">Translate Russian, Chinese and Japanese titles to English</string>
+    <string name="translate_show">Show English under foreign titles</string>
+    <string name="crawl_skip_blocked">Don\'t save entries with blocked keywords</string>
+    <string name="clean_titles">Clean up titles</string>
+    <string name="group_versions">Group versions of the same title</string>
+    <string name="add_trackers">Add public trackers to magnet links</string>
+    <string name="alert_new">Tell me when the crawler finds new matches</string>
+    <string name="searching">Searching…</string>
+    <string name="unlock">Unlock</string>
+    <string name="unlock_biometrics">Unlock with biometrics</string>
+    <plurals name="pin_retry">
+        <item quantity="one">Try again in %1$d second</item>
+        <item quantity="other">Try again in %1$d seconds</item>
+    </plurals>
+    <string name="pin_required">Enter a 6–12 digit PIN.</string>
+    <string name="pin_checking">Checking PIN…</string>
+    <string name="pin_wrong">Incorrect PIN or unable to authenticate.</string>
+    <string name="pin_fallback">Use your app PIN to unlock.</string>
+    <string name="biometric_failed">Biometric not recognised.</string>
+    <string name="biometric_unavailable">Biometric unlock unavailable. Use your PIN.</string>
+</resources>
