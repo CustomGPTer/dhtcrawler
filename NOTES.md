@@ -1,8 +1,5 @@
-DHT Crawler 1.0.9
+## DHT Crawler 1.0.10
 
-New
-- DHT Crawler is now open source under the GNU GPL version 3. Anyone can read the code, check what it does and build it themselves: github.com/CustomGPTer/dhtcrawler
-- Settings > About has an "Open source (GPL-3.0)" button that opens the source code and licence.
-- Each release is now checked automatically against the published source, file for file.
+- An old search alert no longer opens again when you turn the phone or open the app from recent apps.
 
-Nothing else has changed. Install over your current DHT Crawler to keep everything.
+Installs over the earlier version and keeps everything.
